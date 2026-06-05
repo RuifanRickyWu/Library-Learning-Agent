@@ -1,0 +1,41 @@
+```json
+{
+  "steps": [
+    {
+      "description": "Select the object pixels that are non-zero from the 1D grid starting from index 0 using the 'selectNonZero' function. This will identify all non-background pixels in the grid.",
+      "function": "selectNonZero",
+      "input_types": ["grid"],
+      "output_type": "object",
+      "arguments": []
+    },
+    {
+      "description": "Count the color values of the non-zero pixels identified in the previous step using the 'mergeAllNonZero' function. This will combine all non-zero pixels into a single object.",
+      "function": "mergeAllNonZero",
+      "input_types": ["grid"],
+      "output_type": "object",
+      "arguments": []
+    },
+    {
+      "description": "Use the 'countColor' function to determine the occurrences of color 7 in the non-zero object created in the previous step.",
+      "function": "countColor",
+      "input_types": ["object"],
+      "output_type": "int",
+      "arguments": []
+    },
+    {
+      "description": "Apply the 'recolour' function to change the color of the pixels identified from the initial grid where color 0 appeared, effectively converting these to color 7 based on their contiguous grouping.",
+      "function": "recolour",
+      "input_types": ["grid"],
+      "output_type": "grid",
+      "arguments": []
+    },
+    {
+      "description": "Transform the resulting grid into a final output grid format using the 'null' function to ensure there are no structural changes.",
+      "function": "null",
+      "input_types": ["grid"],
+      "output_type": "grid",
+      "arguments": []
+    }
+  ]
+}
+```

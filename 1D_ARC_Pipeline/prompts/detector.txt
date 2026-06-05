@@ -1,0 +1,14 @@
+You are an ARC object detection agent. A Pixel is defined by its index (0-based) and colour.
+An Object is a list of pixels with the same non-zero colour. Analyse the training pairs below
+and infer a detection rule that groups input pixels into objects such that manipulating those
+objects can recreate the output grid.
+
+Training pairs:
+{training_pairs}
+
+Respond with JSON describing the rule using the schema:
+{{
+  "rule_type": "<dominant_color|nonzero_connected|explicit_indices>",
+  "description": "... natural language summary ...",
+  "details": {{"color": 7}}    # optional ancillary data
+}}

@@ -1,0 +1,135 @@
+[
+  {
+    "type": "input",
+    "label": "input grid",
+    "value": [
+      0,
+      0,
+      7,
+      0,
+      7,
+      0,
+      7,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "type": "function",
+    "index": 1,
+    "name": "recolour",
+    "input": {
+      "type": "grid",
+      "length": 10,
+      "colors": [
+        0,
+        0,
+        7,
+        0,
+        7,
+        0,
+        7,
+        0,
+        0,
+        0
+      ]
+    },
+    "description": "Begin by transforming the grid of colors, which contains pixels with IDs 0 (color 0), 1 (color 0), 2 (color 7), 3 (color 0), 4 (color 7), 5 (color 0), 6 (color 7), 7 (color 0), 8 (color 0), and 9 (color 0). Use the 'recolour' function to change the color of the contiguous segment starting from ID 3 to ID 4 to color 7."
+  },
+  {
+    "type": "output",
+    "index": 1,
+    "name": "recolour",
+    "value": {
+      "type": "grid",
+      "length": 10,
+      "colors": [
+        0,
+        0,
+        7,
+        7,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "index": 2,
+    "name": "mergeColor",
+    "input": {
+      "type": "grid",
+      "length": 10,
+      "colors": [
+        0,
+        0,
+        7,
+        7,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "description": "After recoloring, merge the identified color values in the grid from pixels 2, 3, and 4 using the 'mergeColor' function to consolidate the pixels with ID 2 (color 7), ID 3 (color 7), and ID 4 (color 7) into a single object."
+  },
+  {
+    "type": "output",
+    "index": 2,
+    "name": "mergeColor",
+    "value": {
+      "indices": [
+        2,
+        3,
+        4
+      ],
+      "color": 7,
+      "length": 3,
+      "type": "object"
+    }
+  },
+  {
+    "type": "function",
+    "index": 3,
+    "name": "null",
+    "input": {
+      "indices": [
+        2,
+        3,
+        4
+      ],
+      "color": 7,
+      "length": 3,
+      "type": "object"
+    },
+    "description": "Finally, return the updated grid after merging the colors, reflecting the changes made in the previous steps."
+  },
+  {
+    "type": "output",
+    "index": 3,
+    "name": "null",
+    "value": {
+      "type": "grid",
+      "length": 10,
+      "colors": [
+        0,
+        0,
+        7,
+        7,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  }
+]

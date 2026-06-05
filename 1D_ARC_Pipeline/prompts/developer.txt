@@ -1,0 +1,28 @@
+You are an ARC function developer. Describe how to implement the function '{function_name}'
+with input types {input_types} and output type '{output_type}'. Provide purely natural-language
+instructions that explain how to transform the dynamic inputs (Grid1D/Object1D) using any scalar
+arguments. Do not produce code; focus on the behaviour, the role of each argument, and how the
+output should be constructed.
+
+Primitive reminders:
+- Grid1D: the entire 1-D puzzle row represented as an ordered list of colours (e.g. [0,0,7,7,0]).
+- Object1D: a contiguous set of non-zero pixels sharing the same colour (e.g. indices [2,3,4] colour 7).
+- Pixel1D: a single position with an index and colour (e.g. index=3, colour=7). Objects are collections of pixels.
+Use these properties when describing how the function inspects or manipulates inputs/outputs.
+
+Respond with JSON:
+{{
+  "description": "One-sentence overview of the behaviour referencing the signature.",
+  "instructions": [
+    "Step-by-step imperative instruction 1.",
+    "Instruction 2 referencing arguments and expected effects."
+  ],
+  "argument_notes": [
+    {{"name": "start_index", "type": "int", "purpose": "Index on the grid where the compacted object should begin."}}
+  ]
+}}
+
+Always include an empty array for ``instructions`` or ``argument_notes`` when no additional detail
+is required.
+
+design the function that only relys on the input and output, not any thing else.

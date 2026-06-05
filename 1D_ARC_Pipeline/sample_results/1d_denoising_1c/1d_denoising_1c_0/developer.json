@@ -1,0 +1,35 @@
+{
+  "dataset": "7220266503351363039-1389925546619827706",
+  "functions": [
+    {
+      "function": "countColor",
+      "record": {
+        "meta_step": {
+          "function_name": "countColor",
+          "input_types": [
+            "object"
+          ],
+          "output_type": "int",
+          "arg_values": {}
+        },
+        "spec": {
+          "description": "The 'countColor' function takes a Grid1D object and returns the count of distinct colors present in the provided grid.",
+          "instructions": [
+            "Identify the unique colors present in the Grid1D provided as input.",
+            "Count the total number of distinct colors identified and return this count."
+          ],
+          "argument_notes": []
+        },
+        "nl_function": {
+          "function": "countColor",
+          "description": "The 'countColor' function takes a Grid1D object and returns the count of distinct colors present in the provided grid.\n- Identify the unique colors present in the Grid1D provided as input.\n- Count the total number of distinct colors identified and return this count.",
+          "input_types": [
+            "object"
+          ],
+          "output_type": "int",
+          "arguments": []
+        }
+      }
+    }
+  ]
+}

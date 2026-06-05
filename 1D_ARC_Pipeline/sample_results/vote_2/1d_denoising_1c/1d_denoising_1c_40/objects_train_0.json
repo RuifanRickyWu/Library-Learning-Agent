@@ -1,0 +1,160 @@
+{
+  "input": {
+    "pixels": {
+      "0": {
+        "pixel_id": 0,
+        "x": 0,
+        "y": 0,
+        "color": 0
+      },
+      "1": {
+        "pixel_id": 1,
+        "x": 1,
+        "y": 0,
+        "color": 0
+      },
+      "2": {
+        "pixel_id": 2,
+        "x": 2,
+        "y": 0,
+        "color": 7
+      },
+      "3": {
+        "pixel_id": 3,
+        "x": 3,
+        "y": 0,
+        "color": 0
+      },
+      "4": {
+        "pixel_id": 4,
+        "x": 4,
+        "y": 0,
+        "color": 7
+      },
+      "5": {
+        "pixel_id": 5,
+        "x": 5,
+        "y": 0,
+        "color": 0
+      },
+      "6": {
+        "pixel_id": 6,
+        "x": 6,
+        "y": 0,
+        "color": 7
+      },
+      "7": {
+        "pixel_id": 7,
+        "x": 7,
+        "y": 0,
+        "color": 0
+      },
+      "8": {
+        "pixel_id": 8,
+        "x": 8,
+        "y": 0,
+        "color": 0
+      },
+      "9": {
+        "pixel_id": 9,
+        "x": 9,
+        "y": 0,
+        "color": 0
+      }
+    },
+    "objects": {
+      "1": {
+        "object_id": 1,
+        "pixels": [
+          "2"
+        ]
+      },
+      "2": {
+        "object_id": 2,
+        "pixels": [
+          "4"
+        ]
+      },
+      "3": {
+        "object_id": 3,
+        "pixels": [
+          "6"
+        ]
+      }
+    }
+  },
+  "output": {
+    "pixels": {
+      "0": {
+        "pixel_id": 0,
+        "x": 0,
+        "y": 0,
+        "color": 0
+      },
+      "1": {
+        "pixel_id": 1,
+        "x": 1,
+        "y": 0,
+        "color": 0
+      },
+      "2": {
+        "pixel_id": 2,
+        "x": 2,
+        "y": 0,
+        "color": 7
+      },
+      "3": {
+        "pixel_id": 3,
+        "x": 3,
+        "y": 0,
+        "color": 7
+      },
+      "4": {
+        "pixel_id": 4,
+        "x": 4,
+        "y": 0,
+        "color": 7
+      },
+      "5": {
+        "pixel_id": 5,
+        "x": 5,
+        "y": 0,
+        "color": 0
+      },
+      "6": {
+        "pixel_id": 6,
+        "x": 6,
+        "y": 0,
+        "color": 0
+      },
+      "7": {
+        "pixel_id": 7,
+        "x": 7,
+        "y": 0,
+        "color": 0
+      },
+      "8": {
+        "pixel_id": 8,
+        "x": 8,
+        "y": 0,
+        "color": 0
+      },
+      "9": {
+        "pixel_id": 9,
+        "x": 9,
+        "y": 0,
+        "color": 0
+      }
+    },
+    "objects": {
+      "1": {
+        "object_id": 1,
+        "pixels": [
+          "2",
+          "3",
+          "4"
+        ]
+      }
+    }
+  }
+}

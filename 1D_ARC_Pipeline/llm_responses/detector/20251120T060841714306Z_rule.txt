@@ -1,0 +1,7 @@
+```json
+{
+  "rule_type": "dominant_color",
+  "description": "Identify and extend the continuous segment of the most frequent non-zero color.",
+  "details": {"color": 7}
+}
+```

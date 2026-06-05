@@ -1,0 +1,31 @@
+{
+  "steps": [
+    {
+      "function": "recolour",
+      "description": "First, we will recolor the contiguous segment of pixels starting from pixel ID 2, which has the color 7, within the input grid. The target color will change from 7 to itself to demonstrate recoloring without other changes.",
+      "input_types": [
+        "grid"
+      ],
+      "output_type": "grid",
+      "arguments": []
+    },
+    {
+      "function": "mergeColor",
+      "description": "Next, we will merge the colors in the modified grid to consolidate the pixel information, ensuring that the output retains the structure of colors and their indices.",
+      "input_types": [
+        "grid"
+      ],
+      "output_type": "object",
+      "arguments": []
+    },
+    {
+      "function": "toGrid",
+      "description": "Finally, we will convert the object produced from the merging step back into a structured grid format to produce the final output.",
+      "input_types": [
+        "object"
+      ],
+      "output_type": "grid",
+      "arguments": []
+    }
+  ]
+}

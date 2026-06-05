@@ -1,0 +1,131 @@
+{
+  "dataset": "1d_denoising_1c_40",
+  "rule_description": "Identify and extend the continuous segment of the most frequent non-zero color.",
+  "rule_spec": {
+    "rule_type": "dominant_color",
+    "description": "Identify and extend the continuous segment of the most frequent non-zero color.",
+    "details": {
+      "color": 7
+    }
+  },
+  "training": [
+    {
+      "index": 0,
+      "input": {
+        "colors": [
+          0,
+          0,
+          7,
+          0,
+          7,
+          0,
+          7,
+          0,
+          0,
+          0
+        ],
+        "objects": [
+          {
+            "indices": [
+              2,
+              4,
+              6
+            ],
+            "color": 7,
+            "length": 3
+          }
+        ]
+      },
+      "output": {
+        "colors": [
+          0,
+          0,
+          7,
+          7,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "objects": [
+          {
+            "indices": [
+              2,
+              3,
+              4
+            ],
+            "color": 7,
+            "length": 3
+          }
+        ]
+      }
+    }
+  ],
+  "test": [
+    {
+      "index": 0,
+      "input": {
+        "colors": [
+          0,
+          7,
+          0,
+          0,
+          7,
+          0,
+          0,
+          7,
+          0,
+          0
+        ],
+        "objects": [
+          {
+            "indices": [
+              1,
+              4,
+              7
+            ],
+            "color": 7,
+            "length": 3
+          }
+        ]
+      }
+    }
+  ],
+  "objects_by_grid": {
+    "0 0 7 0 7 0 7 0 0 0": [
+      {
+        "indices": [
+          2,
+          4,
+          6
+        ],
+        "color": 7,
+        "length": 3
+      }
+    ],
+    "0 0 7 7 7 0 0 0 0 0": [
+      {
+        "indices": [
+          2,
+          3,
+          4
+        ],
+        "color": 7,
+        "length": 3
+      }
+    ],
+    "0 7 0 0 7 0 0 7 0 0": [
+      {
+        "indices": [
+          1,
+          4,
+          7
+        ],
+        "color": 7,
+        "length": 3
+      }
+    ]
+  }
+}

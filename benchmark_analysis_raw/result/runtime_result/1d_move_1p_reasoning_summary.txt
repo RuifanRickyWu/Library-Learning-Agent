@@ -1,0 +1,210 @@
+================================================================================
+REASONING PATH SUMMARY - 1d_move_1p
+================================================================================
+
+Total Tasks: 50
+Correct: 6 (12.0%)
+Average Reasoning Length: 268 words
+Total Tokens Used: 52,612
+
+================================================================================
+INDIVIDUAL TASK SUMMARIES
+================================================================================
+
+1. ✗ 1d_move_1p_0
+   Runtime: 26.11s | Reasoning: 437 words | Tokens: 1799
+   Error: None
+
+2. ✗ 1d_move_1p_1
+   Runtime: 18.75s | Reasoning: 426 words | Tokens: 1873
+   Error: None
+
+3. ✗ 1d_move_1p_10
+   Runtime: 9.32s | Reasoning: 287 words | Tokens: 1232
+   Error: Length mismatch: predicted row has 27 elements, expected has 23 elements
+
+4. ✗ 1d_move_1p_11
+   Runtime: 12.55s | Reasoning: 350 words | Tokens: 1297
+   Error: None
+
+5. ✗ 1d_move_1p_12
+   Runtime: 11.87s | Reasoning: 304 words | Tokens: 1317
+   Error: None
+
+6. ✗ 1d_move_1p_13
+   Runtime: 15.76s | Reasoning: 0 words | 
+   Error: Prediction is None
+
+7. ✗ 1d_move_1p_14
+   Runtime: 13.14s | Reasoning: 282 words | Tokens: 1252
+   Error: Length mismatch: predicted row has 19 elements, expected has 23 elements
+
+8. ✗ 1d_move_1p_15
+   Runtime: 9.28s | Reasoning: 315 words | Tokens: 1112
+   Error: None
+
+9. ✗ 1d_move_1p_16
+   Runtime: 19.74s | Reasoning: 442 words | Tokens: 1679
+   Error: None
+
+10. ✗ 1d_move_1p_17
+   Runtime: 9.55s | Reasoning: 0 words | 
+   Error: Prediction is None
+
+11. ✗ 1d_move_1p_18
+   Runtime: 20.83s | Reasoning: 370 words | Tokens: 1403
+   Error: None
+
+12. ✗ 1d_move_1p_19
+   Runtime: 15.39s | Reasoning: 354 words | Tokens: 1203
+   Error: None
+
+13. ✗ 1d_move_1p_2
+   Runtime: 12.95s | Reasoning: 0 words | 
+   Error: Prediction is None
+
+14. ✗ 1d_move_1p_20
+   Runtime: 11.51s | Reasoning: 266 words | Tokens: 1092
+   Error: None
+
+15. ✓ 1d_move_1p_21
+   Runtime: 24.59s | Reasoning: 373 words | Tokens: 1363
+
+16. ✗ 1d_move_1p_22
+   Runtime: 12.80s | Reasoning: 0 words | 
+   Error: Prediction is None
+
+17. ✗ 1d_move_1p_23
+   Runtime: 7.78s | Reasoning: 255 words | Tokens: 868
+   Error: None
+
+18. ✗ 1d_move_1p_24
+   Runtime: 12.52s | Reasoning: 325 words | Tokens: 1353
+   Error: None
+
+19. ✗ 1d_move_1p_25
+   Runtime: 21.47s | Reasoning: 424 words | Tokens: 1672
+   Error: Length mismatch: predicted row has 18 elements, expected has 23 elements
+
+20. ✗ 1d_move_1p_26
+   Runtime: 23.37s | Reasoning: 489 words | Tokens: 2026
+   Error: None
+
+21. ✗ 1d_move_1p_27
+   Runtime: 8.23s | Reasoning: 0 words | 
+   Error: Prediction is None
+
+22. ✗ 1d_move_1p_28
+   Runtime: 18.90s | Reasoning: 486 words | Tokens: 2011
+   Error: None
+
+23. ✓ 1d_move_1p_29
+   Runtime: 9.31s | Reasoning: 261 words | Tokens: 864
+
+24. ✗ 1d_move_1p_3
+   Runtime: 8.58s | Reasoning: 0 words | 
+   Error: Prediction is None
+
+25. ✗ 1d_move_1p_30
+   Runtime: 6.79s | Reasoning: 260 words | Tokens: 952
+   Error: None
+
+26. ✗ 1d_move_1p_31
+   Runtime: 8.21s | Reasoning: 328 words | Tokens: 1323
+   Error: Length mismatch: predicted row has 21 elements, expected has 25 elements
+
+27. ✗ 1d_move_1p_32
+   Runtime: 23.91s | Reasoning: 0 words | 
+   Error: Prediction is None
+
+28. ✗ 1d_move_1p_33
+   Runtime: 10.84s | Reasoning: 0 words | 
+   Error: Prediction is None
+
+29. ✓ 1d_move_1p_34
+   Runtime: 5.13s | Reasoning: 259 words | Tokens: 965
+
+30. ✗ 1d_move_1p_35
+   Runtime: 8.67s | Reasoning: 254 words | Tokens: 1131
+   Error: Length mismatch: predicted row has 20 elements, expected has 21 elements
+
+31. ✗ 1d_move_1p_36
+   Runtime: 12.60s | Reasoning: 284 words | Tokens: 1216
+   Error: None
+
+32. ✗ 1d_move_1p_37
+   Runtime: 6.84s | Reasoning: 0 words | 
+   Error: Prediction is None
+
+33. ✗ 1d_move_1p_38
+   Runtime: 18.37s | Reasoning: 347 words | Tokens: 1329
+   Error: None
+
+34. ✗ 1d_move_1p_39
+   Runtime: 6.78s | Reasoning: 0 words | 
+   Error: Prediction is None
+
+35. ✗ 1d_move_1p_4
+   Runtime: 18.66s | Reasoning: 386 words | Tokens: 1636
+   Error: None
+
+36. ✗ 1d_move_1p_40
+   Runtime: 21.67s | Reasoning: 434 words | Tokens: 1672
+   Error: None
+
+37. ✗ 1d_move_1p_41
+   Runtime: 16.10s | Reasoning: 346 words | Tokens: 1262
+   Error: None
+
+38. ✓ 1d_move_1p_42
+   Runtime: 14.32s | Reasoning: 482 words | Tokens: 1907
+
+39. ✗ 1d_move_1p_43
+   Runtime: 8.83s | Reasoning: 0 words | 
+   Error: Prediction is None
+
+40. ✓ 1d_move_1p_44
+   Runtime: 5.17s | Reasoning: 239 words | Tokens: 753
+
+41. ✗ 1d_move_1p_45
+   Runtime: 8.39s | Reasoning: 299 words | Tokens: 1070
+   Error: None
+
+42. ✗ 1d_move_1p_46
+   Runtime: 23.21s | Reasoning: 396 words | Tokens: 1523
+   Error: None
+
+43. ✗ 1d_move_1p_47
+   Runtime: 14.43s | Reasoning: 318 words | Tokens: 1224
+   Error: None
+
+44. ✗ 1d_move_1p_48
+   Runtime: 17.25s | Reasoning: 459 words | Tokens: 1905
+   Error: None
+
+45. ✗ 1d_move_1p_49
+   Runtime: 9.62s | Reasoning: 287 words | Tokens: 1356
+   Error: None
+
+46. ✗ 1d_move_1p_5
+   Runtime: 8.12s | Reasoning: 312 words | Tokens: 1296
+   Error: None
+
+47. ✗ 1d_move_1p_6
+   Runtime: 15.01s | Reasoning: 336 words | Tokens: 1313
+   Error: None
+
+48. ✗ 1d_move_1p_7
+   Runtime: 6.57s | Reasoning: 219 words | Tokens: 748
+   Error: None
+
+49. ✓ 1d_move_1p_8
+   Runtime: 6.41s | Reasoning: 231 words | Tokens: 796
+
+50. ✗ 1d_move_1p_9
+   Runtime: 17.29s | Reasoning: 458 words | Tokens: 1819
+   Error: Length mismatch: predicted row has 24 elements, expected has 25 elements
+
+================================================================================
+Detailed reasoning traces saved to: result/runtime_result/reasoning_traces/1d_move_1p/
+================================================================================

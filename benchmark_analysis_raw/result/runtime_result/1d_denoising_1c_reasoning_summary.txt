@@ -1,0 +1,212 @@
+================================================================================
+REASONING PATH SUMMARY - 1d_denoising_1c
+================================================================================
+
+Total Tasks: 50
+Correct: 2 (4.0%)
+Average Reasoning Length: 283 words
+Total Tokens Used: 68,569
+
+================================================================================
+INDIVIDUAL TASK SUMMARIES
+================================================================================
+
+1. ✗ 1d_denoising_1c_0
+   Runtime: 10.63s | Reasoning: 264 words | Tokens: 1412
+   Error: None
+
+2. ✗ 1d_denoising_1c_1
+   Runtime: 11.86s | Reasoning: 283 words | Tokens: 1432
+   Error: None
+
+3. ✗ 1d_denoising_1c_10
+   Runtime: 31.05s | Reasoning: 497 words | Tokens: 2169
+   Error: None
+
+4. ✗ 1d_denoising_1c_11
+   Runtime: 10.78s | Reasoning: 283 words | Tokens: 1428
+   Error: Length mismatch: predicted row has 20 elements, expected has 32 elements
+
+5. ✗ 1d_denoising_1c_12
+   Runtime: 10.56s | Reasoning: 306 words | Tokens: 1509
+   Error: Length mismatch: predicted row has 72 elements, expected has 32 elements
+
+6. ✗ 1d_denoising_1c_13
+   Runtime: 11.85s | Reasoning: 344 words | Tokens: 1597
+   Error: None
+
+7. ✓ 1d_denoising_1c_14
+   Runtime: 11.83s | Reasoning: 312 words | Tokens: 1455
+
+8. ✗ 1d_denoising_1c_15
+   Runtime: 9.01s | Reasoning: 275 words | Tokens: 1414
+   Error: Length mismatch: predicted row has 29 elements, expected has 32 elements
+
+9. ✗ 1d_denoising_1c_16
+   Runtime: 8.29s | Reasoning: 0 words | 
+   Error: Prediction is None
+
+10. ✗ 1d_denoising_1c_17
+   Runtime: 17.07s | Reasoning: 349 words | Tokens: 1570
+   Error: None
+
+11. ✗ 1d_denoising_1c_18
+   Runtime: 13.71s | Reasoning: 275 words | Tokens: 1429
+   Error: None
+
+12. ✗ 1d_denoising_1c_19
+   Runtime: 10.33s | Reasoning: 254 words | Tokens: 1395
+   Error: None
+
+13. ✗ 1d_denoising_1c_2
+   Runtime: 10.82s | Reasoning: 0 words | 
+   Error: Prediction is None
+
+14. ✗ 1d_denoising_1c_20
+   Runtime: 14.44s | Reasoning: 334 words | Tokens: 1544
+   Error: None
+
+15. ✗ 1d_denoising_1c_21
+   Runtime: 11.88s | Reasoning: 280 words | Tokens: 1422
+   Error: Length mismatch: predicted row has 40 elements, expected has 32 elements
+
+16. ✗ 1d_denoising_1c_22
+   Runtime: 14.87s | Reasoning: 327 words | Tokens: 1570
+   Error: Length mismatch: predicted row has 22 elements, expected has 32 elements
+
+17. ✗ 1d_denoising_1c_23
+   Runtime: 14.57s | Reasoning: 353 words | Tokens: 1598
+   Error: Length mismatch: predicted row has 30 elements, expected has 32 elements
+
+18. ✗ 1d_denoising_1c_24
+   Runtime: 7.71s | Reasoning: 246 words | Tokens: 1401
+   Error: Length mismatch: predicted row has 29 elements, expected has 33 elements
+
+19. ✗ 1d_denoising_1c_25
+   Runtime: 15.64s | Reasoning: 346 words | Tokens: 1557
+   Error: Length mismatch: predicted row has 45 elements, expected has 33 elements
+
+20. ✗ 1d_denoising_1c_26
+   Runtime: 12.81s | Reasoning: 336 words | Tokens: 1491
+   Error: None
+
+21. ✗ 1d_denoising_1c_27
+   Runtime: 21.30s | Reasoning: 355 words | Tokens: 1592
+   Error: None
+
+22. ✗ 1d_denoising_1c_28
+   Runtime: 12.93s | Reasoning: 284 words | Tokens: 1452
+   Error: Length mismatch: predicted row has 24 elements, expected has 33 elements
+
+23. ✗ 1d_denoising_1c_29
+   Runtime: 9.11s | Reasoning: 236 words | Tokens: 1370
+   Error: Length mismatch: predicted row has 27 elements, expected has 33 elements
+
+24. ✗ 1d_denoising_1c_3
+   Runtime: 11.65s | Reasoning: 260 words | Tokens: 1419
+   Error: Length mismatch: predicted row has 18 elements, expected has 33 elements
+
+25. ✗ 1d_denoising_1c_30
+   Runtime: 11.40s | Reasoning: 267 words | Tokens: 1422
+   Error: Length mismatch: predicted row has 40 elements, expected has 32 elements
+
+26. ✗ 1d_denoising_1c_31
+   Runtime: 11.94s | Reasoning: 320 words | Tokens: 1504
+   Error: None
+
+27. ✗ 1d_denoising_1c_32
+   Runtime: 11.39s | Reasoning: 302 words | Tokens: 1514
+   Error: Length mismatch: predicted row has 31 elements, expected has 33 elements
+
+28. ✗ 1d_denoising_1c_33
+   Runtime: 16.64s | Reasoning: 315 words | Tokens: 1551
+   Error: Length mismatch: predicted row has 34 elements, expected has 32 elements
+
+29. ✗ 1d_denoising_1c_34
+   Runtime: 15.36s | Reasoning: 349 words | Tokens: 1554
+   Error: None
+
+30. ✗ 1d_denoising_1c_35
+   Runtime: 11.15s | Reasoning: 310 words | Tokens: 1501
+   Error: Length mismatch: predicted row has 28 elements, expected has 32 elements
+
+31. ✗ 1d_denoising_1c_36
+   Runtime: 17.59s | Reasoning: 339 words | Tokens: 1561
+   Error: Length mismatch: predicted row has 32 elements, expected has 33 elements
+
+32. ✗ 1d_denoising_1c_37
+   Runtime: 7.52s | Reasoning: 239 words | Tokens: 1377
+   Error: None
+
+33. ✗ 1d_denoising_1c_38
+   Runtime: 18.65s | Reasoning: 509 words | Tokens: 2077
+   Error: None
+
+34. ✗ 1d_denoising_1c_39
+   Runtime: 13.54s | Reasoning: 319 words | Tokens: 1548
+   Error: Length mismatch: predicted row has 31 elements, expected has 33 elements
+
+35. ✗ 1d_denoising_1c_4
+   Runtime: 13.74s | Reasoning: 370 words | Tokens: 1623
+   Error: None
+
+36. ✗ 1d_denoising_1c_40
+
+37. ✗ 1d_denoising_1c_41
+   Runtime: 14.31s | Reasoning: 246 words | Tokens: 1363
+   Error: Length mismatch: predicted row has 23 elements, expected has 32 elements
+
+38. ✗ 1d_denoising_1c_42
+   Runtime: 13.60s | Reasoning: 339 words | Tokens: 1531
+   Error: Length mismatch: predicted row has 20 elements, expected has 32 elements
+
+39. ✗ 1d_denoising_1c_43
+   Runtime: 12.77s | Reasoning: 295 words | Tokens: 1437
+   Error: Length mismatch: predicted row has 34 elements, expected has 32 elements
+
+40. ✗ 1d_denoising_1c_44
+   Runtime: 11.04s | Reasoning: 269 words | Tokens: 1435
+   Error: Length mismatch: predicted row has 21 elements, expected has 33 elements
+
+41. ✗ 1d_denoising_1c_45
+   Runtime: 10.31s | Reasoning: 288 words | Tokens: 1439
+   Error: Length mismatch: predicted row has 25 elements, expected has 32 elements
+
+42. ✓ 1d_denoising_1c_46
+   Runtime: 11.12s | Reasoning: 294 words | Tokens: 1505
+
+43. ✗ 1d_denoising_1c_47
+   Runtime: 15.15s | Reasoning: 416 words | Tokens: 1761
+   Error: Length mismatch: predicted row has 32 elements, expected has 33 elements
+
+44. ✗ 1d_denoising_1c_48
+   Runtime: 22.93s | Reasoning: 496 words | Tokens: 2040
+   Error: None
+
+45. ✗ 1d_denoising_1c_49
+   Runtime: 11.57s | Reasoning: 277 words | Tokens: 1466
+   Error: None
+
+46. ✗ 1d_denoising_1c_5
+   Runtime: 12.16s | Reasoning: 0 words | 
+   Error: Prediction is None
+
+47. ✗ 1d_denoising_1c_6
+   Runtime: 13.75s | Reasoning: 0 words | 
+   Error: Prediction is None
+
+48. ✗ 1d_denoising_1c_7
+   Runtime: 9.23s | Reasoning: 280 words | Tokens: 1408
+   Error: None
+
+49. ✗ 1d_denoising_1c_8
+   Runtime: 8.93s | Reasoning: 253 words | Tokens: 1376
+   Error: Length mismatch: predicted row has 24 elements, expected has 32 elements
+
+50. ✗ 1d_denoising_1c_9
+   Runtime: 10.19s | Reasoning: 240 words | Tokens: 1350
+   Error: None
+
+================================================================================
+Detailed reasoning traces saved to: result/runtime_result/reasoning_traces/1d_denoising_1c/
+================================================================================

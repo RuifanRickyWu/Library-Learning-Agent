@@ -1,0 +1,28 @@
+You are an ARC planning agent. Available typed NL functions (with signatures and descriptions) are provided below as JSON:
+{functions_description}
+
+Training pairs (each includes the full detector metadata showing pixel IDs, coordinates and object memberships). Your NL descriptions MUST reference explicit object IDs or pixel IDs from these metadata blocks and clearly state the type (Grid, Object, Int, Direction, etc.) consumed/produced at each step. Keep every step at the same granularity as the available NL functions—avoid abstract summaries.
+
+{training_pairs}
+
+{feedback}
+
+Produce a plan (grid -> grid) as JSON with schema:
+{{
+  "steps": [
+     {{
+       "description": "Natural-language description referencing concrete object/pixel IDs and naming the typed function to use",
+       "function": "optional explicit function name if you know it",
+       "input_types": ["grid"],
+       "output_type": "object",
+       "arguments": [
+           {{"name": "scalar_name", "type": "int", "value": 10}}
+       ]
+     }}
+  ]
+}}
+Only include scalar arguments (int, direction, bool); the executor will provide Grid1D/Object1D inputs. Be precise and keep descriptions aligned with the available NL functions.
+
+Important: 
+- The very last step of the plan should be the ouput of the final Grid.
+- you do not need to limit your step within these functions, there is a developer to help you when there is unseen function. your goal is just aim to find a generalized step based on the pair of input and output.

@@ -1,0 +1,143 @@
+[
+  {
+    "type": "input",
+    "label": "input grid",
+    "value": [
+      0,
+      0,
+      7,
+      0,
+      7,
+      0,
+      7,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "type": "function",
+    "index": 1,
+    "name": "recolour",
+    "input": {
+      "type": "grid",
+      "length": 10,
+      "colors": [
+        0,
+        0,
+        7,
+        0,
+        7,
+        0,
+        7,
+        0,
+        0,
+        0
+      ]
+    },
+    "description": "First, we will recolor the contiguous segment of pixels starting from pixel ID 2, which has the color 7, within the input grid. The target color will change from 7 to itself to demonstrate recoloring without other changes."
+  },
+  {
+    "type": "output",
+    "index": 1,
+    "name": "recolour",
+    "value": {
+      "type": "grid",
+      "length": 10,
+      "colors": [
+        0,
+        0,
+        7,
+        7,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "index": 2,
+    "name": "mergeColor",
+    "input": {
+      "type": "grid",
+      "length": 10,
+      "colors": [
+        0,
+        0,
+        7,
+        7,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "description": "Next, we will merge the colors in the modified grid to consolidate the pixel information, ensuring that the output retains the structure of colors and their indices."
+  },
+  {
+    "type": "retry",
+    "reason": "output",
+    "target_step": 2,
+    "attempt": 1,
+    "error": "[Executor] mergeColor must return Object1D (got type=Grid1D)",
+    "warning": true
+  },
+  {
+    "type": "output",
+    "index": 2,
+    "name": "mergeColor",
+    "value": {
+      "indices": [
+        2,
+        3,
+        4
+      ],
+      "color": 7,
+      "length": 3,
+      "type": "object"
+    }
+  },
+  {
+    "type": "function",
+    "index": 3,
+    "name": "toGrid",
+    "input": {
+      "indices": [
+        2,
+        3,
+        4
+      ],
+      "color": 7,
+      "length": 3,
+      "type": "object"
+    },
+    "description": "Finally, we will convert the object produced from the merging step back into a structured grid format to produce the final output."
+  },
+  {
+    "type": "output",
+    "index": 3,
+    "name": "toGrid",
+    "value": {
+      "type": "grid",
+      "length": 10,
+      "colors": [
+        0,
+        0,
+        7,
+        7,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  }
+]

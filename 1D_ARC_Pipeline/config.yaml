@@ -1,0 +1,20 @@
+openai:
+  api_key: ""
+  model: "gpt-4o-mini"
+
+detector:
+  model: "gpt-4o-mini"
+
+orchestrator:
+  model: "gpt-4o-mini"
+  votes: 3
+
+developer:
+  model: "gpt-4o-mini"
+
+executor:
+  show_progress: true
+  verbose: false
+
+paths:
+  output_root: "results"

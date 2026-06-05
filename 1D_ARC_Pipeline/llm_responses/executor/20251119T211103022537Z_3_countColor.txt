@@ -1,0 +1,11 @@
+```json
+{
+  "type": "object",
+  "indices": [
+    2,
+    3,
+    4
+  ],
+  "color": 7
+}
+```

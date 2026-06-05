@@ -1,0 +1,93 @@
+================================================================================
+1D ARC BENCHMARK - NUMERICAL ANALYSIS REPORT
+================================================================================
+
+BASIC STATISTICS
+--------------------------------------------------------------------------------
+Total Tasks: 150
+Total Correct: 36
+Overall Accuracy: 24.00%
+Element Accuracy: 51.72% (±44.19%)
+Average Runtime: 12.39s (±4.57s)
+Total Runtime: 1846.70s
+Total Tokens Used: 170,166
+Average Tokens per Task: 1361
+
+STATISTICS BY TASK TYPE
+--------------------------------------------------------------------------------
+
+1d_move_1p:
+  Tasks: 50
+  Correct: 6
+  Accuracy: 12.00%
+  Element Accuracy: 53.27% (±42.76%)
+  Avg Runtime: 13.47s
+  Total Tokens: 52,612
+
+1d_denoising_1c:
+  Tasks: 50
+  Correct: 2
+  Accuracy: 4.00%
+  Element Accuracy: 29.33% (±37.75%)
+  Avg Runtime: 13.07s
+  Total Tokens: 68,569
+
+1d_fill:
+  Tasks: 50
+  Correct: 28
+  Accuracy: 56.00%
+  Element Accuracy: 72.12% (±41.05%)
+  Avg Runtime: 10.65s
+  Total Tokens: 48,985
+
+
+ERROR ANALYSIS
+--------------------------------------------------------------------------------
+Total Errors: 114
+  Agent Failures: 24
+  Prediction Errors: 90
+
+
+1d_move_1p:
+  Total Errors: 44
+  Agent Errors: 11
+  Prediction Errors: 33
+
+1d_denoising_1c:
+  Total Errors: 48
+  Agent Errors: 4
+  Prediction Errors: 44
+
+1d_fill:
+  Total Errors: 22
+  Agent Errors: 9
+  Prediction Errors: 13
+
+
+PERFORMANCE METRICS
+--------------------------------------------------------------------------------
+Macro-averaged Performance:
+  Precision: 29.37%
+  Recall: 24.00%
+  F1 Score: 26.41%
+
+
+1d_move_1p:
+  Precision: 15.38%
+  Recall: 12.00%
+  F1 Score: 13.48%
+  Success Rate: 78.00%
+
+1d_denoising_1c:
+  Precision: 4.44%
+  Recall: 4.00%
+  F1 Score: 4.21%
+  Success Rate: 90.00%
+
+1d_fill:
+  Precision: 68.29%
+  Recall: 56.00%
+  F1 Score: 61.54%
+  Success Rate: 82.00%
+
+================================================================================

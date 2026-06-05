@@ -1,0 +1,104 @@
+[
+  {
+    "type": "input",
+    "label": "input grid",
+    "value": [
+      0,
+      7,
+      0,
+      0,
+      7,
+      0,
+      0,
+      7,
+      0,
+      0
+    ]
+  },
+  {
+    "type": "function",
+    "index": 1,
+    "name": "recolour",
+    "input": {
+      "type": "grid",
+      "length": 10,
+      "colors": [
+        0,
+        7,
+        0,
+        0,
+        7,
+        0,
+        0,
+        7,
+        0,
+        0
+      ]
+    },
+    "description": "I will use the 'recolour' function to change the color of the pixels at positions 3 and 4 (currently color 0 and 7) to 7, starting from index 2. This will consolidate the colors at positions 2, 3, and 4 into a single color (7)."
+  },
+  {
+    "type": "output",
+    "index": 1,
+    "name": "recolour",
+    "value": {
+      "type": "grid",
+      "length": 10,
+      "colors": [
+        0,
+        7,
+        7,
+        7,
+        7,
+        0,
+        0,
+        7,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "index": 2,
+    "name": "recolour",
+    "input": {
+      "type": "grid",
+      "length": 10,
+      "colors": [
+        0,
+        7,
+        7,
+        7,
+        7,
+        0,
+        0,
+        7,
+        0,
+        0
+      ]
+    },
+    "description": "Finally, I will return the modified grid output which has the updated colors."
+  },
+  {
+    "type": "output",
+    "index": 2,
+    "name": "recolour",
+    "value": {
+      "type": "grid",
+      "length": 10,
+      "colors": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    }
+  }
+]

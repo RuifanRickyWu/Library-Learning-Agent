@@ -1,0 +1,19 @@
+agent: "openai"
+
+openai:
+  api_key: ""
+  model: "gpt-4o-mini"
+  temperature: 0.0
+  max_tokens: 2000
+
+gemini:
+  api_key: ""
+  model: "models/gemini-2.0-flash"
+  temperature: 0.0
+  max_tokens: 2000
+
+paths:
+  data_dir: "data"
+  results_dir: "result/runtime_result"
+  visualization_dir: "result/visualization"
+  numerical_analysis_dir: "result/numerical_analysis"

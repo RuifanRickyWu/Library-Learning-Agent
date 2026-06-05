@@ -1,0 +1,24 @@
+================================================================================
+REASONING PATH SUMMARY - 1d_fill
+================================================================================
+
+Total Tasks: 2
+Correct: 0 (0.0%)
+Average Reasoning Length: 0 words
+Total Tokens Used: 0
+
+================================================================================
+INDIVIDUAL TASK SUMMARIES
+================================================================================
+
+1. ✗ 1d_fill_0
+   Runtime: 0.12s | Reasoning: 0 words | 
+   Error: Prediction is None
+
+2. ✗ 1d_fill_1
+   Runtime: 0.12s | Reasoning: 0 words | 
+   Error: Prediction is None
+
+================================================================================
+Detailed reasoning traces saved to: result/runtime_result/reasoning_traces/1d_fill/
+================================================================================

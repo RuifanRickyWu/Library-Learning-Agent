@@ -1,0 +1,7 @@
+```json
+{
+  "rule_type": "nonzero_connected",
+  "description": "Group adjacent pixels with the same non-zero color into objects. In the output, the connected non-zero color (7) is preserved while moving isolated pixels to their closest valid positions.",
+  "details": {"color": 7}
+}
+```

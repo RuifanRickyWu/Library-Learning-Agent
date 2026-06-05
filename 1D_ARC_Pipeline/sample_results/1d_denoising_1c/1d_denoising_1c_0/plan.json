@@ -1,0 +1,52 @@
+{
+  "dataset": "7220266503351363039-1389925546619827706",
+  "plan": [
+    {
+      "function": "mergeAllNonZero",
+      "description": "Start by shifting all non-zero pixels to the left to eliminate gaps and create a consolidated object representation starting from the leftmost non-zero pixel index.",
+      "input_types": [
+        "grid"
+      ],
+      "output_type": "object",
+      "arguments": []
+    },
+    {
+      "function": "mergeAllNonZero",
+      "description": "Next, I will merge all non-zero pixels into a single Object1D to prepare for recoloring by consolidating their information.",
+      "input_types": [
+        "grid"
+      ],
+      "output_type": "object",
+      "arguments": []
+    },
+    {
+      "function": "recolour",
+      "description": "Now, I will change the color of the merged non-zero pixels to a specified color (for example, color 2) to unify their appearance.",
+      "input_types": [
+        "grid"
+      ],
+      "output_type": "grid",
+      "arguments": []
+    },
+    {
+      "function": "null",
+      "description": "Finally, I will return the final modified grid to complete the transformation process.",
+      "input_types": [
+        "grid"
+      ],
+      "output_type": "grid",
+      "arguments": []
+    }
+  ],
+  "functions": [
+    {
+      "name": "detect_primary_object_1d_denoising_1c_0",
+      "source": "detector",
+      "rule_spec": {
+        "rule_type": "nonzero_connected",
+        "description": "Group adjacent pixels with the same non-zero color into objects. Manipulating these detected objects can recreate the output grid as shown in the training pairs, where the colors are moved to fill the left side of the grid while maintaining continuity for each color.",
+        "details": {}
+      }
+    }
+  ]
+}

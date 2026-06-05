@@ -1,0 +1,62 @@
+================================================================================
+OVERALL REASONING PATH ANALYSIS
+================================================================================
+
+Timestamp: 2025-11-19T17:50:19.336173
+Model: gpt-4o-mini
+
+================================================================================
+OVERALL STATISTICS
+================================================================================
+Total Tasks: 100
+Total Correct: 8
+Overall Accuracy: 8.00%
+Total Runtime: 1314.1 seconds
+Average Runtime per Task: 13.14 seconds
+
+================================================================================
+REASONING STATISTICS
+================================================================================
+Total Reasoning Words: 27,511
+Average Reasoning Words per Task: 275
+Total Tokens Used: 121,181
+Average Tokens per Task: 1212
+
+================================================================================
+BY TASK TYPE
+================================================================================
+
+1d_denoising_1c:
+  Tasks: 50
+  Correct: 2 (4.0%)
+  Avg Reasoning: 288 words
+  Total Tokens: 68,569
+  Avg Runtime: 13.07s
+
+1d_move_1p:
+  Tasks: 50
+  Correct: 6 (12.0%)
+  Avg Reasoning: 268 words
+  Total Tokens: 52,612
+  Avg Runtime: 13.47s
+
+================================================================================
+DETAILED TRACES LOCATION
+================================================================================
+Individual task reasoning traces (JSON + TXT) saved to:
+  - result/runtime_result/reasoning_traces/1d_denoising_1c/
+  - result/runtime_result/reasoning_traces/1d_move_1p/
+
+Per-task-type summaries saved to:
+  - result/runtime_result/1d_denoising_1c_reasoning_summary.txt
+  - result/runtime_result/1d_move_1p_reasoning_summary.txt
+
+================================================================================
+Each individual trace contains:
+  - Full prompt sent to the LLM
+  - Complete reasoning path (Chain-of-Thought)
+  - Training examples used
+  - Test input and outputs (expected vs predicted)
+  - API usage statistics
+  - Result evaluation
+================================================================================

@@ -1,0 +1,7 @@
+```json
+{
+  "rule_type": "nonzero_connected",
+  "description": "Group pixels with the same non-zero colour into objects based on their connectivity, preserving the order of the non-zero pixels.",
+  "details": {"color": 7}
+}
+```

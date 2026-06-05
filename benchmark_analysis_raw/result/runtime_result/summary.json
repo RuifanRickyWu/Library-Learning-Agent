@@ -1,0 +1,35 @@
+{
+  "timestamp": "2025-11-19T17:50:19.336173",
+  "model": "gpt-4o-mini",
+  "task_types": {
+    "1d_denoising_1c": {
+      "num_tasks": 50,
+      "num_correct": 2,
+      "accuracy": 0.04,
+      "avg_reasoning_words": 288.38775510204084,
+      "total_tokens": 68569,
+      "avg_runtime": 13.074526120205315
+    },
+    "1d_move_1p": {
+      "num_tasks": 50,
+      "num_correct": 6,
+      "accuracy": 0.12,
+      "avg_reasoning_words": 267.6,
+      "total_tokens": 52612,
+      "avg_runtime": 13.469914445877075
+    }
+  },
+  "overall": {
+    "total_tasks": 100,
+    "total_correct": 8,
+    "overall_accuracy": 0.08,
+    "total_runtime_seconds": 1314.1475021839142,
+    "avg_runtime_per_task": 13.141475021839142
+  },
+  "reasoning_statistics": {
+    "total_reasoning_words": 27511,
+    "avg_reasoning_words_per_task": 275.11,
+    "total_tokens_used": 121181,
+    "avg_tokens_per_task": 1211.81
+  }
+}

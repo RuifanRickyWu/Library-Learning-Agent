@@ -1,0 +1,8 @@
+{
+  "description": "The 'countColor' function takes a Grid1D object and returns the count of distinct colors present in the provided grid.",
+  "instructions": [
+    "Identify the unique colors present in the Grid1D provided as input.",
+    "Count the total number of distinct colors identified and return this count."
+  ],
+  "argument_notes": []
+}

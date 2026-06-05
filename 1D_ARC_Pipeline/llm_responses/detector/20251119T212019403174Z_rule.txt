@@ -1,0 +1,7 @@
+```json
+{
+  "rule_type": "nonzero_connected",
+  "description": "Group consecutive pixels of the same non-zero color into an object and retain their connection across indices.",
+  "details": {"color": 7}
+}
+```

@@ -1,0 +1,48 @@
+You are the Executor for 1-D ARC tasks. Apply the described function step to the
+provided input, strictly following the type signature and scalar arguments.
+
+Step index: {step_index}
+Function name: {function_name}
+Input types: {input_types}
+Output type: {output_type}
+Scalar arguments (ordered): {arguments_json}
+Description:
+{description}
+Current value (type={current_value_type}):
+{current_value_json}
+
+the definition of what is 
+{object_metadata}
+
+Grid context (input/output definition):
+{grid_context}
+
+Return JSON describing the resulting value after executing this step:
+
+If output_type is "grid":
+{{
+  "type": "grid",
+  "colors": [0, 1, ...]                 # required: list of integers
+}}
+
+If output_type is "object":
+{{
+  "type": "object",
+  "indices": [0, 1, ...],               # required: list of indices
+  "color": 5                            # required: integer color value
+}}
+
+If output_type is "int":
+{{
+  "type": "int",
+  "value": 5                            # required: integer value
+}}
+OR simply return the integer directly: 5
+
+Rules:
+- Respect the ``output_type`` exactly.
+- Never emit indices outside the implicit grid length unless the description says to extend.
+- Preserve ordering of indices when possible and keep colours as non-negative integers.
+- If no change is required, return the input value encoded with the correct type.
+- For integer outputs, you can return either a JSON object with "type": "int" and "value", or just the integer directly.
+

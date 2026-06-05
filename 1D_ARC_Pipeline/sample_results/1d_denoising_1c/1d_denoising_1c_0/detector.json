@@ -1,0 +1,725 @@
+{
+  "dataset": "7220266503351363039-1389925546619827706",
+  "rule_description": "Group adjacent pixels with the same non-zero color into objects. Manipulating these detected objects can recreate the output grid as shown in the training pairs, where the colors are moved to fill the left side of the grid while maintaining continuity for each color.",
+  "rule_spec": {
+    "rule_type": "nonzero_connected",
+    "description": "Group adjacent pixels with the same non-zero color into objects. Manipulating these detected objects can recreate the output grid as shown in the training pairs, where the colors are moved to fill the left side of the grid while maintaining continuity for each color.",
+    "details": {}
+  },
+  "training": [
+    {
+      "index": 0,
+      "input": {
+        "colors": [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "objects": [
+          {
+            "indices": [
+              2
+            ],
+            "color": 4,
+            "length": 1
+          },
+          {
+            "indices": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "color": 4,
+            "length": 10
+          },
+          {
+            "indices": [
+              22
+            ],
+            "color": 4,
+            "length": 1
+          }
+        ]
+      },
+      "output": {
+        "colors": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "objects": [
+          {
+            "indices": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "color": 4,
+            "length": 10
+          }
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "input": {
+        "colors": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          2,
+          0,
+          0,
+          2,
+          0,
+          0,
+          2,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "objects": [
+          {
+            "indices": [
+              3
+            ],
+            "color": 2,
+            "length": 1
+          },
+          {
+            "indices": [
+              6
+            ],
+            "color": 2,
+            "length": 1
+          },
+          {
+            "indices": [
+              9
+            ],
+            "color": 2,
+            "length": 1
+          },
+          {
+            "indices": [
+              12
+            ],
+            "color": 2,
+            "length": 1
+          },
+          {
+            "indices": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28
+            ],
+            "color": 2,
+            "length": 15
+          }
+        ]
+      },
+      "output": {
+        "colors": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "objects": [
+          {
+            "indices": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28
+            ],
+            "color": 2,
+            "length": 15
+          }
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "input": {
+        "colors": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "objects": [
+          {
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "color": 4,
+            "length": 14
+          },
+          {
+            "indices": [
+              17
+            ],
+            "color": 4,
+            "length": 1
+          },
+          {
+            "indices": [
+              22
+            ],
+            "color": 4,
+            "length": 1
+          }
+        ]
+      },
+      "output": {
+        "colors": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "objects": [
+          {
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "color": 4,
+            "length": 14
+          }
+        ]
+      }
+    }
+  ],
+  "test": [
+    {
+      "index": 0,
+      "input": {
+        "colors": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          0,
+          0,
+          3,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "objects": [
+          {
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "color": 3,
+            "length": 12
+          },
+          {
+            "indices": [
+              14
+            ],
+            "color": 3,
+            "length": 1
+          },
+          {
+            "indices": [
+              17
+            ],
+            "color": 3,
+            "length": 1
+          },
+          {
+            "indices": [
+              21
+            ],
+            "color": 3,
+            "length": 1
+          }
+        ]
+      }
+    }
+  ],
+  "objects_by_grid": {
+    "0 0 4 0 0 0 0 0 4 4 4 4 4 4 4 4 4 4 0 0 0 0 4 0 0 0 0 0 0 0 0 0": [
+      {
+        "indices": [
+          2
+        ],
+        "color": 4,
+        "length": 1
+      },
+      {
+        "indices": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "color": 4,
+        "length": 10
+      },
+      {
+        "indices": [
+          22
+        ],
+        "color": 4,
+        "length": 1
+      }
+    ],
+    "0 0 0 0 0 0 0 0 4 4 4 4 4 4 4 4 4 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0": [
+      {
+        "indices": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "color": 4,
+        "length": 10
+      }
+    ],
+    "0 0 0 2 0 0 2 0 0 2 0 0 2 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 0 0 0": [
+      {
+        "indices": [
+          3
+        ],
+        "color": 2,
+        "length": 1
+      },
+      {
+        "indices": [
+          6
+        ],
+        "color": 2,
+        "length": 1
+      },
+      {
+        "indices": [
+          9
+        ],
+        "color": 2,
+        "length": 1
+      },
+      {
+        "indices": [
+          12
+        ],
+        "color": 2,
+        "length": 1
+      },
+      {
+        "indices": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "color": 2,
+        "length": 15
+      }
+    ],
+    "0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 0 0 0": [
+      {
+        "indices": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "color": 2,
+        "length": 15
+      }
+    ],
+    "4 4 4 4 4 4 4 4 4 4 4 4 4 4 0 0 0 4 0 0 0 0 4 0 0 0 0 0 0 0 0 0": [
+      {
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "color": 4,
+        "length": 14
+      },
+      {
+        "indices": [
+          17
+        ],
+        "color": 4,
+        "length": 1
+      },
+      {
+        "indices": [
+          22
+        ],
+        "color": 4,
+        "length": 1
+      }
+    ],
+    "4 4 4 4 4 4 4 4 4 4 4 4 4 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0": [
+      {
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "color": 4,
+        "length": 14
+      }
+    ],
+    "3 3 3 3 3 3 3 3 3 3 3 3 0 0 3 0 0 3 0 0 0 3 0 0 0 0 0 0 0 0 0 0": [
+      {
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "color": 3,
+        "length": 12
+      },
+      {
+        "indices": [
+          14
+        ],
+        "color": 3,
+        "length": 1
+      },
+      {
+        "indices": [
+          17
+        ],
+        "color": 3,
+        "length": 1
+      },
+      {
+        "indices": [
+          21
+        ],
+        "color": 3,
+        "length": 1
+      }
+    ]
+  }
+}

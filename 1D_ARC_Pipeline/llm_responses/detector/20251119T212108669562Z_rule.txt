@@ -1,0 +1,7 @@
+```json
+{
+  "rule_type": "nonzero_connected",
+  "description": "Group adjacent pixels of the same non-zero color into objects, while ignoring zero pixels.",
+  "details": {"color": 7}
+}
+```

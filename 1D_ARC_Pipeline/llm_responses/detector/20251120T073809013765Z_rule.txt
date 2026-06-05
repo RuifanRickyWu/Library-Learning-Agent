@@ -1,0 +1,7 @@
+```json
+{
+  "rule_type": "nonzero_connected",
+  "description": "Group adjacent pixels with the same non-zero color into objects. Manipulating these detected objects can recreate the output grid as shown in the training pairs, where the colors are moved to fill the left side of the grid while maintaining continuity for each color.",
+  "details": {}
+}
+```

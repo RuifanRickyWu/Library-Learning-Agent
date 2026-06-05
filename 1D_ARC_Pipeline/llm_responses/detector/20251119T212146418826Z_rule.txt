@@ -1,0 +1,7 @@
+```json
+{
+  "rule_type": "nonzero_connected",
+  "description": "Pixels of the same non-zero color that are connected in sequence are grouped together to form an object.",
+  "details": {"color": 7}
+}
+```

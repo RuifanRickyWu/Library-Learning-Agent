@@ -1,0 +1,137 @@
+[
+  {
+    "function": "mergeColor",
+    "description": "The 'mergeColor' function combines color values from a provided grid, consolidating them into an object based on specified indices.\n- Begin at the start_index provided, and iterate through the grid to identify color values and their respective positions.\n- For each unique color value encountered, create a key in the output object with the color as the key and an array of indices where this color appears as the value.",
+    "input_types": [
+      "grid"
+    ],
+    "output_type": "object",
+    "arguments": []
+  },
+  {
+    "function": "createObject",
+    "description": "The 'createObject' function takes an object input and generates a new object based on transformations applied using scalar arguments such as offsets, lengths, or anchor indices. It is used as a generic constructor to reshape or refine an existing Object1D into another Object1D.",
+    "input_types": [
+      "object"
+    ],
+    "output_type": "object",
+    "arguments": []
+  },
+  {
+    "function": "recolour",
+    "description": "The 'recolour' function transforms a specified contiguous group of pixels in a 1-D grid, changing their colour based on the provided starting index.\n- Identify the start_index which marks the beginning of the contiguous object within the grid.\n- Examine the grid from the start_index to find all contiguous pixels that share the same colour.\n- Gather the indices of these pixels into a list, creating an Object1D for the contiguous set.\n- Change the colour of each pixel in the identified Object1D to a new specified colour, ensuring that the overall grid structure remains intact.",
+    "input_types": [
+      "grid"
+    ],
+    "output_type": "grid",
+    "arguments": []
+  },
+  {
+    "function": "shift",
+    "description": "The 'shift' function manipulates a 1D object by compacting it towards a specified index, shifting elements accordingly.\n- Begin with the input object, which is organized in a 1D grid format.\n- Identify the 'start_index' to determine where the compacted elements should start from.\n- Shift elements of the object to the left or right of the 'start_index' to compact the structure, filling in gaps created by the shift.",
+    "input_types": [
+      "object"
+    ],
+    "output_type": "object",
+    "arguments": []
+  },
+  {
+    "function": "toGrid",
+    "description": "The 'toGrid' function transforms a one-dimensional object input into a structured grid format.\n- Begin by identifying the keys and values of the input object, which will serve as the entries for the grid.\n- Determine the dimensions of the grid based on the length of the input object and any specified scalar arguments that dictate the desired grid size.",
+    "input_types": [
+      "object"
+    ],
+    "output_type": "grid",
+    "arguments": []
+  },
+  {
+    "function": "selectColor",
+    "description": "The 'selectColor' function processes a grid of color values, producing an object that consolidates selected colors based on a start index.\n- Identify the grid input from which to select color values.\n- Use the start_index argument to determine where in the grid to begin selecting the colors for the output object.",
+    "input_types": [
+      "grid"
+    ],
+    "output_type": "object",
+    "arguments": []
+  },
+  {
+    "function": "selectNonZero",
+    "description": "The 'selectNonZero' function collects all non-zero pixels in a grid into a single Object1D. It is useful for denoising tasks where zero represents background and any non-zero value is considered part of the foreground object.",
+    "input_types": [
+      "grid"
+    ],
+    "output_type": "object",
+    "arguments": []
+  },
+  {
+    "function": "cropSegment",
+    "description": "The 'cropSegment' function transforms a 1-D grid by extracting a contiguous segment, starting from a specified index, and compresses it into a tightly packed representation.\n- Identify the segment of the Grid1D that begins at the specified start_index.\n- Traverse the grid from the start_index to locate the first non-zero pixel and record its position.\n- Continue traversing until the segment is completed, capturing all contiguous non-zero pixels sharing the same colour.\n- Remove any zero pixels that may exist to the left of the first non-zero pixel in the segment to ensure compact representation.\n- Construct the output Grid1D by including only the identified segment of contiguous non-zero pixels, ensuring it retains its order and structure.",
+    "input_types": [
+      "grid"
+    ],
+    "output_type": "grid",
+    "arguments": []
+  },
+  {
+    "function": "growObject",
+    "description": "The 'growObject' function expands an Object1D by a given number of pixels in a specified direction. It accepts an object, an integer growth amount, and a direction ('left', 'right', or 'both') and adds new pixels at the boundary, usually using the object's current colour.",
+    "input_types": [
+      "object",
+      "int",
+      "direction"
+    ],
+    "output_type": "object",
+    "arguments": []
+  },
+  {
+    "function": "countColor",
+    "description": "Count the number of colors in the object",
+    "input_types": [
+      "object"
+    ],
+    "output_type": "int",
+    "arguments": []
+  },
+  {
+    "function": "majorityColor",
+    "description": "The 'majorityColor' function inspects a grid and returns the colour (int) that appears most frequently, optionally ignoring background (usually zero). It is often used in denoising tasks to identify the main foreground colour.",
+    "input_types": [
+      "grid"
+    ],
+    "output_type": "int",
+    "arguments": []
+  },
+  {
+    "function": "mergeAllNonZero",
+    "description": "The 'mergeAllNonZero' function merges every non-zero pixel in a grid into a single Object1D, regardless of colour. It is used when the task requires treating all non-background pixels as one composite shape before applying further operations like recolouring or shifting.",
+    "input_types": [
+      "grid"
+    ],
+    "output_type": "object",
+    "arguments": []
+  },
+  {
+    "function": "null",
+    "description": "The 'null' function takes a Grid1D input and returns a new Grid1D output that is identical to the input, effectively performing no changes.",
+    "input_types": [
+      "grid"
+    ],
+    "output_type": "grid",
+    "arguments": []
+  },
+  {
+    "function": "MoveRight",
+    "description": "The 'null' function takes a Grid1D input and returns a new Grid1D output that is identical to the input, effectively performing no changes.",
+    "input_types": [
+      "o", "object",
+      "o", "int"
+    ],
+    "output_type":  g: "grid",
+    "arguments": []
+  },
+
+  Function MoveRight:
+Input: o:object, n:int
+Output: g:grid
+Program Body: We now move the [o]:object [n]:int pixels to the right, producing the updated [g]:grid.
+
+]

@@ -1,0 +1,26 @@
+{
+  "null": {
+    "meta_step": {
+      "function_name": "null",
+      "input_types": [
+        "grid"
+      ],
+      "output_type": "grid",
+      "arg_values": {}
+    },
+    "spec": {
+      "description": "The 'null' function takes a Grid1D input and returns a new Grid1D output that is identical to the input, effectively performing no changes.",
+      "instructions": [],
+      "argument_notes": []
+    },
+    "nl_function": {
+      "function": "null",
+      "description": "The 'null' function takes a Grid1D input and returns a new Grid1D output that is identical to the input, effectively performing no changes.",
+      "input_types": [
+        "grid"
+      ],
+      "output_type": "grid",
+      "arguments": []
+    }
+  }
+}
